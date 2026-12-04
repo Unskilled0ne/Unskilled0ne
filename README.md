@@ -133,6 +133,8 @@ A library of focused repositories that each take **one security control and prov
 | **[ephemera](https://github.com/Unskilled0ne/ephemera)** | Cache-Control | Demonstrates a shared cache retaining a secret response sent without cache directives, then proves `Cache-Control: no-store` keeps it out while public assets stay cacheable |
 | **[facet](https://github.com/Unskilled0ne/facet)** | Excessive Data Exposure | Demonstrates whole-object serialization leaking password hashes and internal flags, then proves an allowlist serializer exposes only public fields and fails closed on new fields |
 | **[bellows](https://github.com/Unskilled0ne/bellows)** | Entity Expansion | Demonstrates a tiny nested-entity XML document amplifying 10,000× in the real expat parser (billion laughs), then proves defusedxml forbids entity definitions |
+| **[vigil](https://github.com/Unskilled0ne/vigil)** | Symlink Following | Demonstrates a write following an attacker-planted symlink to clobber a protected file (CWE-59), then proves opening with `O_NOFOLLOW` refuses the symlinked path |
+| **[enclave](https://github.com/Unskilled0ne/enclave)** | Cookie Scope | Demonstrates a `Domain=example.com` cookie being sent to an attacker-controlled sibling subdomain, then proves a host-only cookie stays confined to the exact host |
 
 ---
 
