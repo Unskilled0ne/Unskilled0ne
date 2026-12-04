@@ -110,6 +110,8 @@ A library of focused repositories that each take **one security control and prov
 | **[rekey](https://github.com/Unskilled0ne/rekey)** | Session Fixation | Demonstrates an attacker-known session id becoming authenticated after an in-place login, then proves rotating the id on login makes the fixated id useless |
 | **[winnow](https://github.com/Unskilled0ne/winnow)** | Breached Passwords | Demonstrates a complexity-only policy accepting a known-breached password, then proves a HIBP k-anonymity breach-corpus check rejects breached passwords |
 | **[shroud](https://github.com/Unskilled0ne/shroud)** | Secret Redaction | Demonstrates passwords/API keys/tokens leaking verbatim into a log, then proves recursive key-based redaction masks them while keeping benign fields |
+| **[notary](https://github.com/Unskilled0ne/notary)** | Webhook Signatures | Demonstrates a forged webhook processed by a no-check handler, then proves HMAC signature + timestamp verification rejects forgery, tampering and replay |
+| **[ticket](https://github.com/Unskilled0ne/ticket)** | Signed Capability URLs | Demonstrates an unsigned `?file=&exp=` link letting the client swap the file id (IDOR), then proves HMAC-signed expiring links reject tampering and expiry |
 
 ---
 
