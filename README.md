@@ -93,6 +93,8 @@ A library of focused repositories that each take **one security control and prov
 | **[entropy](https://github.com/Unskilled0ne/entropy)** | Insecure Randomness | Performs the real attack — reconstructs a Mersenne Twister from 624 observed outputs and predicts its future exactly — then proves the same attack fails against `secrets` |
 | **[ration](https://github.com/Unskilled0ne/ration)** | Decompression Bomb | Demonstrates a tiny zlib payload expanding to 20 MB with a naive inflate, then proves a bounded inflate stops at a byte cap without materialising the bomb |
 | **[glyph](https://github.com/Unskilled0ne/glyph)** | Unicode Normalization | Demonstrates a fullwidth look-alike bypassing a naive reserved-name check, then proves NFKC+casefold canonicalization catches look-alikes and case variants |
+| **[decant](https://github.com/Unskilled0ne/decant)** | Unsafe YAML Load | Demonstrates PyYAML's full loader executing attacker-chosen calls via `!!python/object` tags, then proves `safe_load` refuses those tags while parsing benign YAML |
+| **[scribe](https://github.com/Unskilled0ne/scribe)** | Log Injection | Demonstrates a newline in a logged value forging a second log line, then proves sanitizing CR/LF/control characters keeps each record on one line |
 
 ---
 
