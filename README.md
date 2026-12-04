@@ -70,6 +70,10 @@ A library of focused repositories that each take **one security control and prov
 | **[brine](https://github.com/Unskilled0ne/brine)** | Password Storage | Argon2id verifies the right password, rejects wrong/tampered hashes, and classifies md5/sha1/plaintext storage as insecure |
 | **[lintel](https://github.com/Unskilled0ne/lintel)** | HTTP Security Headers | A hardened nginx carries CSP, HSTS, nosniff, DENY, Referrer-Policy, Permissions-Policy and COOP; the baseline carries none |
 | **[weir](https://github.com/Unskilled0ne/weir)** | Rate Limiting | A request burst is throttled to 429 on the `limit_req` endpoint and served in full on the unthrottled one |
+| **[cartouche](https://github.com/Unskilled0ne/cartouche)** | XXE Defense | Demonstrates a naive XML parser leaking a local file via an external entity, then proves defusedxml refuses XXE and billion-laughs bombs |
+| **[golem](https://github.com/Unskilled0ne/golem)** | Insecure Deserialization | Shows a real pickle RCE, then proves a JSON loader and an HMAC-signed loader refuse the payload without executing code |
+| **[palisade](https://github.com/Unskilled0ne/palisade)** | CORS Policy | A hardened nginx reflects and credentials only allowlisted origins; the misconfigured one reflects any Origin with `Allow-Credentials: true` |
+| **[bailey](https://github.com/Unskilled0ne/bailey)** | Path Traversal | Demonstrates `../` escaping a naive file root, then proves the safe server realpath-confines every request to the root |
 
 ---
 
