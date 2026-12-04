@@ -85,6 +85,8 @@ A library of focused repositories that each take **one security control and prov
 | **[countersign](https://github.com/Unskilled0ne/countersign)** | CSRF | Demonstrates a naive handler performing a state change for a tokenless forged request, then proves an HMAC synchronizer token rejects missing/cross-session/tampered tokens |
 | **[pinion](https://github.com/Unskilled0ne/pinion)** | JWT Verification | Demonstrates `alg:none`, attacker-signed and tampered tokens all trusted when read without verification, then proves verifying the RS256 signature with a pinned algorithm rejects every forgery |
 | **[corral](https://github.com/Unskilled0ne/corral)** | Zip Slip | Demonstrates a `../` tar entry escaping the target directory with a naive extractor, then proves realpath confinement refuses traversal/absolute/link members |
+| **[inert](https://github.com/Unskilled0ne/inert)** | Template Injection (SSTI) | Demonstrates `{{7*7}}` executing when user input is compiled as the template, then proves passing it as context data keeps it literal and the sandbox blocks internals escapes |
+| **[anchor](https://github.com/Unskilled0ne/anchor)** | Host-Header Injection | Demonstrates reset-link poisoning by trusting a spoofed `Host` header, then proves an allowlist-plus-canonical-host builder ignores spoofed/look-alike/ported headers |
 
 ---
 
