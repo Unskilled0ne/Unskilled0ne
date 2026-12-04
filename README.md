@@ -139,6 +139,8 @@ A library of focused repositories that each take **one security control and prov
 | **[lockstep](https://github.com/Unskilled0ne/lockstep)** | Timing-Safe Compare | Demonstrates a byte-at-a-time attack recovering a secret through an early-exit comparator's timing side channel, then proves a constant-time compare leaks no signal |
 | **[reveal](https://github.com/Unskilled0ne/reveal)** | Trojan Source | Demonstrates bidi-override and zero-width characters passing a naive ASCII-control check (CVE-2021-42574), then proves a dangerous-set scan catches and pinpoints them |
 | **[mint](https://github.com/Unskilled0ne/mint)** | Token Randomness | Demonstrates a UUIDv1 token leaking the host MAC and creation time and being time-ordered, then proves UUIDv4 tokens carry neither and are unpredictable |
+| **[reckon](https://github.com/Unskilled0ne/reckon)** | Eval Injection | Demonstrates `eval()` on a calculator string executing arbitrary code (`__import__`), then proves an AST-allowlist evaluator rejects all code while computing real arithmetic |
+| **[consign](https://github.com/Unskilled0ne/consign)** | JWT Audience | Demonstrates a token minted for one service being accepted by another when `aud` is unchecked, then proves verifying `aud` rejects cross-service tokens |
 
 ---
 
