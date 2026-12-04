@@ -104,6 +104,8 @@ A library of focused repositories that each take **one security control and prov
 | **[keystone](https://github.com/Unskilled0ne/keystone)** | Weak JWT Secret | Cracks a weak HS256 secret offline from one token and forges an admin token the server accepts, then proves a high-entropy secret resists the same attack |
 | **[axis](https://github.com/Unskilled0ne/axis)** | XPath Injection | Demonstrates a string-built XPath login bypassed by `' or '1'='1` against lxml (matches all users), then proves XPath variable binding neutralises the payload |
 | **[distil](https://github.com/Unskilled0ne/distil)** | LDAP Injection | Demonstrates a raw `(cn=…)` filter matching all entries for a `*` wildcard against an ldap3 mock directory, then proves RFC-4515 escaping neutralises it |
+| **[interlock](https://github.com/Unskilled0ne/interlock)** | Race Condition (TOCTOU) | Forces the interleaving so two concurrent withdrawals overdraw a non-atomic account (double-spend), then proves a lock serializes them so only one succeeds |
+| **[quill](https://github.com/Unskilled0ne/quill)** | CSV Formula Injection | Demonstrates a user cell staying a live `=HYPERLINK` formula in a naive CSV export, then proves neutralizing cells that start with formula triggers keeps them inert |
 
 ---
 
