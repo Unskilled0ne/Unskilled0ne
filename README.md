@@ -127,6 +127,8 @@ A library of focused repositories that each take **one security control and prov
 | **[plumb](https://github.com/Unskilled0ne/plumb)** | JSON Depth Limit | Demonstrates deeply nested JSON crashing `json.loads` with RecursionError (a tiny-request DoS), then proves a non-recursive depth scan rejects it |
 | **[obscura](https://github.com/Unskilled0ne/obscura)** | Authenticated Encryption | Demonstrates AES-ECB leaking repeated plaintext blocks and being deterministic, then proves AES-GCM with a random nonce hides patterns and detects tampering |
 | **[canon](https://github.com/Unskilled0ne/canon)** | Parameter Pollution | Demonstrates `role=user&role=admin` making a first-value filter and last-value handler disagree (privilege bypass), then proves rejecting duplicate parameters stops it |
+| **[operand](https://github.com/Unskilled0ne/operand)** | Argument Injection | Demonstrates a user value like `--force` being parsed as a command option even with `shell=False`, then proves a `--` end-of-options separator makes it an inert operand |
+| **[lacquer](https://github.com/Unskilled0ne/lacquer)** | Template Autoescaping | Demonstrates Jinja2 `autoescape=False` reflecting a `<script>` value as live HTML, then proves autoescaping HTML-escapes data in text and attribute contexts |
 
 ---
 
