@@ -65,6 +65,11 @@ A library of focused repositories that each take **one security control and prov
 | **[augur](https://github.com/Unskilled0ne/augur)** | API Security | Schemathesis flags an API that breaks its OpenAPI contract and passes its conformant twin |
 | **[splinter](https://github.com/Unskilled0ne/splinter)** | Fuzzing / Memory Safety | libFuzzer + AddressSanitizer find a planted stack-buffer-overflow and stay clean on the bounds-checked fix |
 | **[vellum](https://github.com/Unskilled0ne/vellum)** | Log Integrity | A hash-chained audit log verifies when pristine and detects + locates every edit, deletion, reorder and splice |
+| **[moat](https://github.com/Unskilled0ne/moat)** | SSRF Defense | Blocks fetches to the cloud metadata endpoint, loopback and private/link-local ranges (checking every resolved address) and allows only public ones |
+| **[lazaret](https://github.com/Unskilled0ne/lazaret)** | Malware Scanning | A real ClamAV engine flags the EICAR test file and passes benign samples clean |
+| **[brine](https://github.com/Unskilled0ne/brine)** | Password Storage | Argon2id verifies the right password, rejects wrong/tampered hashes, and classifies md5/sha1/plaintext storage as insecure |
+| **[lintel](https://github.com/Unskilled0ne/lintel)** | HTTP Security Headers | A hardened nginx carries CSP, HSTS, nosniff, DENY, Referrer-Policy, Permissions-Policy and COOP; the baseline carries none |
+| **[weir](https://github.com/Unskilled0ne/weir)** | Rate Limiting | A request burst is throttled to 429 on the `limit_req` endpoint and served in full on the unthrottled one |
 
 ---
 
