@@ -76,6 +76,9 @@ A library of focused repositories that each take **one security control and prov
 | **[bailey](https://github.com/Unskilled0ne/bailey)** | Path Traversal | Demonstrates `../` escaping a naive file root, then proves the safe server realpath-confines every request to the root |
 | **[cleave](https://github.com/Unskilled0ne/cleave)** | Command Injection | Demonstrates a real RCE via `shell=True` string interpolation, then proves an argv list with `shell=False` runs the same payload as inert data |
 | **[wafer](https://github.com/Unskilled0ne/wafer)** | Cookie Security | A hardened nginx sets `HttpOnly`, `Secure` and `SameSite=Lax` on the session cookie; the insecure baseline sets none |
+| **[bind](https://github.com/Unskilled0ne/bind)** | SQL Injection | Demonstrates a real auth bypass and `UNION` data-exfiltration via string-built SQL, then proves bound parameters neutralise the same payloads |
+| **[escapement](https://github.com/Unskilled0ne/escapement)** | XSS Output Encoding | Shows a live script injection and attribute breakout without autoescaping, then proves Jinja2 autoescaping renders the payload as inert text |
+| **[tether](https://github.com/Unskilled0ne/tether)** | Open Redirect | Keeps `?next=` targets on-site (relative paths or allowlisted hosts) and blocks off-site, `//host`, backslash, `javascript:` and userinfo bypasses |
 
 ---
 
