@@ -98,6 +98,8 @@ A library of focused repositories that each take **one security control and prov
 | **[cadence](https://github.com/Unskilled0ne/cadence)** | TOTP Replay | Demonstrates a valid 2FA code being replayed against a bare validity check, then proves a replay-guarded verifier consumes each code so it works exactly once |
 | **[tranche](https://github.com/Unskilled0ne/tranche)** | Unbounded Pagination | Demonstrates an unbounded client `limit` dumping a whole collection, then proves clamping into `[1, max_limit]` with a default for invalid values bounds the response |
 | **[assay](https://github.com/Unskilled0ne/assay)** | File-Upload Type | Demonstrates a disguised file (HTML named `.png`) passing a declared-Content-Type check, then proves magic-byte sniffing accepts only allowlisted real types |
+| **[gasket](https://github.com/Unskilled0ne/gasket)** | Prototype Pollution | Demonstrates a `__proto__` payload polluting `Object.prototype` via a naive merge (Node/JS), then proves a merge that blocks dangerous keys leaves the prototype clean |
+| **[abacus](https://github.com/Unskilled0ne/abacus)** | Business Logic (Quantity) | Demonstrates a negative line quantity driving a checkout total negative (self-credit), then proves validating quantities are positive bounded integers rejects it |
 
 ---
 
