@@ -141,6 +141,8 @@ A library of focused repositories that each take **one security control and prov
 | **[mint](https://github.com/Unskilled0ne/mint)** | Token Randomness | Demonstrates a UUIDv1 token leaking the host MAC and creation time and being time-ordered, then proves UUIDv4 tokens carry neither and are unpredictable |
 | **[reckon](https://github.com/Unskilled0ne/reckon)** | Eval Injection | Demonstrates `eval()` on a calculator string executing arbitrary code (`__import__`), then proves an AST-allowlist evaluator rejects all code while computing real arithmetic |
 | **[consign](https://github.com/Unskilled0ne/consign)** | JWT Audience | Demonstrates a token minted for one service being accepted by another when `aud` is unchecked, then proves verifying `aud` rejects cross-service tokens |
+| **[precinct](https://github.com/Unskilled0ne/precinct)** | Path Containment | Demonstrates a symlink inside a base directory passing a lexical containment check and reading an outside file, then proves a `realpath` + `commonpath` check rejects it |
+| **[holdfast](https://github.com/Unskilled0ne/holdfast)** | Tar Extraction | Demonstrates a tar member named `../escape.txt` escaping the destination under bare `extractall` (tar-slip), then proves `extractall(filter="data")` refuses it |
 
 ---
 
