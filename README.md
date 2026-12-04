@@ -82,6 +82,9 @@ A library of focused repositories that each take **one security control and prov
 | **[warrant](https://github.com/Unskilled0ne/warrant)** | Object-Level Authz (IDOR) | Demonstrates a naive handler leaking another user's record by id, then proves an ownership/role check denies non-owners while allowing the owner and admins |
 | **[backstop](https://github.com/Unskilled0ne/backstop)** | ReDoS | Demonstrates a catastrophic-backtracking blow-up on a crafted input with the stdlib engine, then proves RE2 matches the same pattern in linear time |
 | **[stencil](https://github.com/Unskilled0ne/stencil)** | Mass Assignment | Demonstrates over-posting escalating `role`/`balance` by binding a whole request body, then proves an allowlist applies only permitted fields |
+| **[countersign](https://github.com/Unskilled0ne/countersign)** | CSRF | Demonstrates a naive handler performing a state change for a tokenless forged request, then proves an HMAC synchronizer token rejects missing/cross-session/tampered tokens |
+| **[pinion](https://github.com/Unskilled0ne/pinion)** | JWT Verification | Demonstrates `alg:none`, attacker-signed and tampered tokens all trusted when read without verification, then proves verifying the RS256 signature with a pinned algorithm rejects every forgery |
+| **[corral](https://github.com/Unskilled0ne/corral)** | Zip Slip | Demonstrates a `../` tar entry escaping the target directory with a naive extractor, then proves realpath confinement refuses traversal/absolute/link members |
 
 ---
 
