@@ -112,6 +112,8 @@ A library of focused repositories that each take **one security control and prov
 | **[shroud](https://github.com/Unskilled0ne/shroud)** | Secret Redaction | Demonstrates passwords/API keys/tokens leaking verbatim into a log, then proves recursive key-based redaction masks them while keeping benign fields |
 | **[notary](https://github.com/Unskilled0ne/notary)** | Webhook Signatures | Demonstrates a forged webhook processed by a no-check handler, then proves HMAC signature + timestamp verification rejects forgery, tampering and replay |
 | **[ticket](https://github.com/Unskilled0ne/ticket)** | Signed Capability URLs | Demonstrates an unsigned `?file=&exp=` link letting the client swap the file id (IDOR), then proves HMAC-signed expiring links reject tampering and expiry |
+| **[veil](https://github.com/Unskilled0ne/veil)** | Error Leakage | Demonstrates a raw exception handler leaking a database DSN and password to the client, then proves a generic response with a correlation id hides the detail while logging it server-side |
+| **[mirror](https://github.com/Unskilled0ne/mirror)** | User Enumeration | Demonstrates login and reset flows revealing whether an account exists, then proves uniform responses give the same answer either way |
 
 ---
 
