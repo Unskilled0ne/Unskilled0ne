@@ -129,6 +129,8 @@ A library of focused repositories that each take **one security control and prov
 | **[canon](https://github.com/Unskilled0ne/canon)** | Parameter Pollution | Demonstrates `role=user&role=admin` making a first-value filter and last-value handler disagree (privilege bypass), then proves rejecting duplicate parameters stops it |
 | **[operand](https://github.com/Unskilled0ne/operand)** | Argument Injection | Demonstrates a user value like `--force` being parsed as a command option even with `shell=False`, then proves a `--` end-of-options separator makes it an inert operand |
 | **[lacquer](https://github.com/Unskilled0ne/lacquer)** | Template Autoescaping | Demonstrates Jinja2 `autoescape=False` reflecting a `<script>` value as live HTML, then proves autoescaping HTML-escapes data in text and attribute contexts |
+| **[lapse](https://github.com/Unskilled0ne/lapse)** | JWT Expiry | Demonstrates an expired token accepted when `exp` verification is disabled, then proves enforcing `exp` rejects expired and claim-less tokens while a valid one works |
+| **[ephemera](https://github.com/Unskilled0ne/ephemera)** | Cache-Control | Demonstrates a shared cache retaining a secret response sent without cache directives, then proves `Cache-Control: no-store` keeps it out while public assets stay cacheable |
 
 ---
 
