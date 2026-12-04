@@ -74,6 +74,8 @@ A library of focused repositories that each take **one security control and prov
 | **[golem](https://github.com/Unskilled0ne/golem)** | Insecure Deserialization | Shows a real pickle RCE, then proves a JSON loader and an HMAC-signed loader refuse the payload without executing code |
 | **[palisade](https://github.com/Unskilled0ne/palisade)** | CORS Policy | A hardened nginx reflects and credentials only allowlisted origins; the misconfigured one reflects any Origin with `Allow-Credentials: true` |
 | **[bailey](https://github.com/Unskilled0ne/bailey)** | Path Traversal | Demonstrates `../` escaping a naive file root, then proves the safe server realpath-confines every request to the root |
+| **[cleave](https://github.com/Unskilled0ne/cleave)** | Command Injection | Demonstrates a real RCE via `shell=True` string interpolation, then proves an argv list with `shell=False` runs the same payload as inert data |
+| **[wafer](https://github.com/Unskilled0ne/wafer)** | Cookie Security | A hardened nginx sets `HttpOnly`, `Secure` and `SameSite=Lax` on the session cookie; the insecure baseline sets none |
 
 ---
 
