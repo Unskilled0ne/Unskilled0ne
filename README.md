@@ -102,6 +102,8 @@ A library of focused repositories that each take **one security control and prov
 | **[abacus](https://github.com/Unskilled0ne/abacus)** | Business Logic (Quantity) | Demonstrates a negative line quantity driving a checkout total negative (self-credit), then proves validating quantities are positive bounded integers rejects it |
 | **[attest](https://github.com/Unskilled0ne/attest)** | TLS Verification | Demonstrates an HTTPS client with `verify=False` accepting an untrusted self-signed cert (MITM-open), then proves verification rejects it and a pinned CA accepts the real one |
 | **[keystone](https://github.com/Unskilled0ne/keystone)** | Weak JWT Secret | Cracks a weak HS256 secret offline from one token and forges an admin token the server accepts, then proves a high-entropy secret resists the same attack |
+| **[axis](https://github.com/Unskilled0ne/axis)** | XPath Injection | Demonstrates a string-built XPath login bypassed by `' or '1'='1` against lxml (matches all users), then proves XPath variable binding neutralises the payload |
+| **[distil](https://github.com/Unskilled0ne/distil)** | LDAP Injection | Demonstrates a raw `(cn=…)` filter matching all entries for a `*` wildcard against an ldap3 mock directory, then proves RFC-4515 escaping neutralises it |
 
 ---
 
