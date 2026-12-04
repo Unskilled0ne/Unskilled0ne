@@ -87,6 +87,8 @@ A library of focused repositories that each take **one security control and prov
 | **[corral](https://github.com/Unskilled0ne/corral)** | Zip Slip | Demonstrates a `../` tar entry escaping the target directory with a naive extractor, then proves realpath confinement refuses traversal/absolute/link members |
 | **[inert](https://github.com/Unskilled0ne/inert)** | Template Injection (SSTI) | Demonstrates `{{7*7}}` executing when user input is compiled as the template, then proves passing it as context data keeps it literal and the sandbox blocks internals escapes |
 | **[anchor](https://github.com/Unskilled0ne/anchor)** | Host-Header Injection | Demonstrates reset-link poisoning by trusting a spoofed `Host` header, then proves an allowlist-plus-canonical-host builder ignores spoofed/look-alike/ported headers |
+| **[sieve](https://github.com/Unskilled0ne/sieve)** | NoSQL Injection | Demonstrates a Mongo operator object (`{$ne:null}`) smuggled in as a password bypassing login against mongomock, then proves a scalar type check refuses operator objects |
+| **[postmark](https://github.com/Unskilled0ne/postmark)** | Email-Header Injection | Demonstrates a CRLF payload injecting a `Bcc` header in a raw build, then proves the `EmailMessage` API refuses embedded CR/LF while building clean messages |
 
 ---
 
