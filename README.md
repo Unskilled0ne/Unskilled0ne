@@ -118,6 +118,8 @@ A library of focused repositories that each take **one security control and prov
 | **[prehash](https://github.com/Unskilled0ne/prehash)** | bcrypt Truncation | Demonstrates a long password with a wrong tail authenticating under raw bcrypt (72-byte truncation), then proves SHA-256 pre-hashing makes the full length count |
 | **[fuse](https://github.com/Unskilled0ne/fuse)** | Reset Tokens | Demonstrates a password-reset token being replayed and never expiring, then proves the safe token burns on first use and is rejected past its TTL |
 | **[berth](https://github.com/Unskilled0ne/berth)** | OAuth redirect_uri | Demonstrates a prefix/`startswith` check accepting lookalike redirect URIs (code hijack), then proves exact matching against registered URIs rejects them |
+| **[splice](https://github.com/Unskilled0ne/splice)** | Response Splitting | Demonstrates a CR/LF header value injecting a Set-Cookie and splitting the response body, then proves rejecting control characters in header values stops it |
+| **[brim](https://github.com/Unskilled0ne/brim)** | Body Size Limit | Demonstrates an unbounded `stream.read()` buffering a whole 5 MB body into memory (DoS), then proves a capped reader rejects oversized bodies without buffering past the limit |
 
 ---
 
