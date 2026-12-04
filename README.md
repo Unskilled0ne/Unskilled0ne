@@ -125,6 +125,8 @@ A library of focused repositories that each take **one security control and prov
 | **[cloister](https://github.com/Unskilled0ne/cloister)** | File Permissions | Demonstrates a credentials file written group/world-readable (0644), then proves atomic `O_CREAT\|O_EXCL` creation at mode 0600 makes it owner-only |
 | **[ordinal](https://github.com/Unskilled0ne/ordinal)** | ORDER BY Injection | Demonstrates an interpolated sort column becoming a blind-SQLi oracle that leaks a secret via row ordering, then proves a column + direction allowlist blocks it |
 | **[plumb](https://github.com/Unskilled0ne/plumb)** | JSON Depth Limit | Demonstrates deeply nested JSON crashing `json.loads` with RecursionError (a tiny-request DoS), then proves a non-recursive depth scan rejects it |
+| **[obscura](https://github.com/Unskilled0ne/obscura)** | Authenticated Encryption | Demonstrates AES-ECB leaking repeated plaintext blocks and being deterministic, then proves AES-GCM with a random nonce hides patterns and detects tampering |
+| **[canon](https://github.com/Unskilled0ne/canon)** | Parameter Pollution | Demonstrates `role=user&role=admin` making a first-value filter and last-value handler disagree (privilege bypass), then proves rejecting duplicate parameters stops it |
 
 ---
 
