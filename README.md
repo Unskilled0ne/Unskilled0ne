@@ -100,6 +100,8 @@ A library of focused repositories that each take **one security control and prov
 | **[assay](https://github.com/Unskilled0ne/assay)** | File-Upload Type | Demonstrates a disguised file (HTML named `.png`) passing a declared-Content-Type check, then proves magic-byte sniffing accepts only allowlisted real types |
 | **[gasket](https://github.com/Unskilled0ne/gasket)** | Prototype Pollution | Demonstrates a `__proto__` payload polluting `Object.prototype` via a naive merge (Node/JS), then proves a merge that blocks dangerous keys leaves the prototype clean |
 | **[abacus](https://github.com/Unskilled0ne/abacus)** | Business Logic (Quantity) | Demonstrates a negative line quantity driving a checkout total negative (self-credit), then proves validating quantities are positive bounded integers rejects it |
+| **[attest](https://github.com/Unskilled0ne/attest)** | TLS Verification | Demonstrates an HTTPS client with `verify=False` accepting an untrusted self-signed cert (MITM-open), then proves verification rejects it and a pinned CA accepts the real one |
+| **[keystone](https://github.com/Unskilled0ne/keystone)** | Weak JWT Secret | Cracks a weak HS256 secret offline from one token and forges an admin token the server accepts, then proves a high-entropy secret resists the same attack |
 
 ---
 
