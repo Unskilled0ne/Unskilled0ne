@@ -95,6 +95,8 @@ A library of focused repositories that each take **one security control and prov
 | **[glyph](https://github.com/Unskilled0ne/glyph)** | Unicode Normalization | Demonstrates a fullwidth look-alike bypassing a naive reserved-name check, then proves NFKC+casefold canonicalization catches look-alikes and case variants |
 | **[decant](https://github.com/Unskilled0ne/decant)** | Unsafe YAML Load | Demonstrates PyYAML's full loader executing attacker-chosen calls via `!!python/object` tags, then proves `safe_load` refuses those tags while parsing benign YAML |
 | **[scribe](https://github.com/Unskilled0ne/scribe)** | Log Injection | Demonstrates a newline in a logged value forging a second log line, then proves sanitizing CR/LF/control characters keeps each record on one line |
+| **[cadence](https://github.com/Unskilled0ne/cadence)** | TOTP Replay | Demonstrates a valid 2FA code being replayed against a bare validity check, then proves a replay-guarded verifier consumes each code so it works exactly once |
+| **[tranche](https://github.com/Unskilled0ne/tranche)** | Unbounded Pagination | Demonstrates an unbounded client `limit` dumping a whole collection, then proves clamping into `[1, max_limit]` with a default for invalid values bounds the response |
 
 ---
 
