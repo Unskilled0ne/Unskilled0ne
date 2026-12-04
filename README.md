@@ -89,6 +89,8 @@ A library of focused repositories that each take **one security control and prov
 | **[anchor](https://github.com/Unskilled0ne/anchor)** | Host-Header Injection | Demonstrates reset-link poisoning by trusting a spoofed `Host` header, then proves an allowlist-plus-canonical-host builder ignores spoofed/look-alike/ported headers |
 | **[sieve](https://github.com/Unskilled0ne/sieve)** | NoSQL Injection | Demonstrates a Mongo operator object (`{$ne:null}`) smuggled in as a password bypassing login against mongomock, then proves a scalar type check refuses operator objects |
 | **[postmark](https://github.com/Unskilled0ne/postmark)** | Email-Header Injection | Demonstrates a CRLF payload injecting a `Bcc` header in a raw build, then proves the `EmailMessage` API refuses embedded CR/LF while building clean messages |
+| **[fathom](https://github.com/Unskilled0ne/fathom)** | GraphQL Depth Limit | Demonstrates an abusively nested recursive query executing with no guard against graphql-core, then proves a pre-execution depth limit rejects the over-deep query |
+| **[entropy](https://github.com/Unskilled0ne/entropy)** | Insecure Randomness | Performs the real attack — reconstructs a Mersenne Twister from 624 observed outputs and predicts its future exactly — then proves the same attack fails against `secrets` |
 
 ---
 
