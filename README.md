@@ -116,6 +116,8 @@ A library of focused repositories that each take **one security control and prov
 | **[mirror](https://github.com/Unskilled0ne/mirror)** | User Enumeration | Demonstrates login and reset flows revealing whether an account exists, then proves uniform responses give the same answer either way |
 | **[launder](https://github.com/Unskilled0ne/launder)** | HTML Sanitization | Demonstrates a hostile comment storing XSS when rendered raw, then proves the nh3 (ammonia) allowlist sanitizer strips script/onerror/javascript: while keeping legitimate formatting |
 | **[prehash](https://github.com/Unskilled0ne/prehash)** | bcrypt Truncation | Demonstrates a long password with a wrong tail authenticating under raw bcrypt (72-byte truncation), then proves SHA-256 pre-hashing makes the full length count |
+| **[fuse](https://github.com/Unskilled0ne/fuse)** | Reset Tokens | Demonstrates a password-reset token being replayed and never expiring, then proves the safe token burns on first use and is rejected past its TTL |
+| **[berth](https://github.com/Unskilled0ne/berth)** | OAuth redirect_uri | Demonstrates a prefix/`startswith` check accepting lookalike redirect URIs (code hijack), then proves exact matching against registered URIs rejects them |
 
 ---
 
