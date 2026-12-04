@@ -131,6 +131,8 @@ A library of focused repositories that each take **one security control and prov
 | **[lacquer](https://github.com/Unskilled0ne/lacquer)** | Template Autoescaping | Demonstrates Jinja2 `autoescape=False` reflecting a `<script>` value as live HTML, then proves autoescaping HTML-escapes data in text and attribute contexts |
 | **[lapse](https://github.com/Unskilled0ne/lapse)** | JWT Expiry | Demonstrates an expired token accepted when `exp` verification is disabled, then proves enforcing `exp` rejects expired and claim-less tokens while a valid one works |
 | **[ephemera](https://github.com/Unskilled0ne/ephemera)** | Cache-Control | Demonstrates a shared cache retaining a secret response sent without cache directives, then proves `Cache-Control: no-store` keeps it out while public assets stay cacheable |
+| **[facet](https://github.com/Unskilled0ne/facet)** | Excessive Data Exposure | Demonstrates whole-object serialization leaking password hashes and internal flags, then proves an allowlist serializer exposes only public fields and fails closed on new fields |
+| **[bellows](https://github.com/Unskilled0ne/bellows)** | Entity Expansion | Demonstrates a tiny nested-entity XML document amplifying 10,000× in the real expat parser (billion laughs), then proves defusedxml forbids entity definitions |
 
 ---
 
