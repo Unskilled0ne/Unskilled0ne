@@ -122,6 +122,7 @@ A library of focused repositories that each take **one security control and prov
 | **[brim](https://github.com/Unskilled0ne/brim)** | Body Size Limit | Demonstrates an unbounded `stream.read()` buffering a whole 5 MB body into memory (DoS), then proves a capped reader rejects oversized bodies without buffering past the limit |
 | **[clamp](https://github.com/Unskilled0ne/clamp)** | Regex Anchoring | Demonstrates a prefix-anchored `re.match` and a `^...$` regex admitting crafted inputs (evil suffix, trailing newline), then proves `re.fullmatch` rejects them |
 | **[relay](https://github.com/Unskilled0ne/relay)** | X-Forwarded-For Trust | Demonstrates a forged `X-Forwarded-For` header impersonating an allowlisted IP, then proves resolving the client IP only from trusted-proxy hops defeats the spoof |
+| **[cloister](https://github.com/Unskilled0ne/cloister)** | File Permissions | Demonstrates a credentials file written group/world-readable (0644), then proves atomic `O_CREAT\|O_EXCL` creation at mode 0600 makes it owner-only |
 
 ---
 
