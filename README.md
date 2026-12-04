@@ -143,6 +143,8 @@ A library of focused repositories that each take **one security control and prov
 | **[consign](https://github.com/Unskilled0ne/consign)** | JWT Audience | Demonstrates a token minted for one service being accepted by another when `aud` is unchecked, then proves verifying `aud` rejects cross-service tokens |
 | **[precinct](https://github.com/Unskilled0ne/precinct)** | Path Containment | Demonstrates a symlink inside a base directory passing a lexical containment check and reading an outside file, then proves a `realpath` + `commonpath` check rejects it |
 | **[holdfast](https://github.com/Unskilled0ne/holdfast)** | Tar Extraction | Demonstrates a tar member named `../escape.txt` escaping the destination under bare `extractall` (tar-slip), then proves `extractall(filter="data")` refuses it |
+| **[touchstone](https://github.com/Unskilled0ne/touchstone)** | Artifact Pinning | Demonstrates a tampered downloaded artifact being used without a hash check (supply-chain attack), then proves verifying it against a pinned SHA-256 rejects it |
+| **[brace](https://github.com/Unskilled0ne/brace)** | Format-String Injection | Demonstrates a user-controlled `str.format` string reading object attributes and a module `SECRET_KEY`, then proves treating input as a value blocks it |
 
 ---
 
