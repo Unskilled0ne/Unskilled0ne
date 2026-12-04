@@ -79,6 +79,9 @@ A library of focused repositories that each take **one security control and prov
 | **[bind](https://github.com/Unskilled0ne/bind)** | SQL Injection | Demonstrates a real auth bypass and `UNION` data-exfiltration via string-built SQL, then proves bound parameters neutralise the same payloads |
 | **[escapement](https://github.com/Unskilled0ne/escapement)** | XSS Output Encoding | Shows a live script injection and attribute breakout without autoescaping, then proves Jinja2 autoescaping renders the payload as inert text |
 | **[tether](https://github.com/Unskilled0ne/tether)** | Open Redirect | Keeps `?next=` targets on-site (relative paths or allowlisted hosts) and blocks off-site, `//host`, backslash, `javascript:` and userinfo bypasses |
+| **[warrant](https://github.com/Unskilled0ne/warrant)** | Object-Level Authz (IDOR) | Demonstrates a naive handler leaking another user's record by id, then proves an ownership/role check denies non-owners while allowing the owner and admins |
+| **[backstop](https://github.com/Unskilled0ne/backstop)** | ReDoS | Demonstrates a catastrophic-backtracking blow-up on a crafted input with the stdlib engine, then proves RE2 matches the same pattern in linear time |
+| **[stencil](https://github.com/Unskilled0ne/stencil)** | Mass Assignment | Demonstrates over-posting escalating `role`/`balance` by binding a whole request body, then proves an allowlist applies only permitted fields |
 
 ---
 
