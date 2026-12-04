@@ -108,6 +108,8 @@ A library of focused repositories that each take **one security control and prov
 | **[quill](https://github.com/Unskilled0ne/quill)** | CSV Formula Injection | Demonstrates a user cell staying a live `=HYPERLINK` formula in a naive CSV export, then proves neutralizing cells that start with formula triggers keeps them inert |
 | **[imprint](https://github.com/Unskilled0ne/imprint)** | Subresource Integrity | Demonstrates a tampered third-party script loading with no integrity check, then proves verifying it against a pinned SRI hash rejects the tamper |
 | **[rekey](https://github.com/Unskilled0ne/rekey)** | Session Fixation | Demonstrates an attacker-known session id becoming authenticated after an in-place login, then proves rotating the id on login makes the fixated id useless |
+| **[winnow](https://github.com/Unskilled0ne/winnow)** | Breached Passwords | Demonstrates a complexity-only policy accepting a known-breached password, then proves a HIBP k-anonymity breach-corpus check rejects breached passwords |
+| **[shroud](https://github.com/Unskilled0ne/shroud)** | Secret Redaction | Demonstrates passwords/API keys/tokens leaking verbatim into a log, then proves recursive key-based redaction masks them while keeping benign fields |
 
 ---
 
