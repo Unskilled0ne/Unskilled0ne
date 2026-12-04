@@ -135,6 +135,8 @@ A library of focused repositories that each take **one security control and prov
 | **[bellows](https://github.com/Unskilled0ne/bellows)** | Entity Expansion | Demonstrates a tiny nested-entity XML document amplifying 10,000× in the real expat parser (billion laughs), then proves defusedxml forbids entity definitions |
 | **[vigil](https://github.com/Unskilled0ne/vigil)** | Symlink Following | Demonstrates a write following an attacker-planted symlink to clobber a protected file (CWE-59), then proves opening with `O_NOFOLLOW` refuses the symlinked path |
 | **[enclave](https://github.com/Unskilled0ne/enclave)** | Cookie Scope | Demonstrates a `Domain=example.com` cookie being sent to an attacker-controlled sibling subdomain, then proves a host-only cookie stays confined to the exact host |
+| **[muster](https://github.com/Unskilled0ne/muster)** | Unsafe Reflection | Demonstrates `getattr(handler, user_name)()` invoking an internal destructive method and reaching dunder attributes (CWE-470), then proves an action allowlist blocks it |
+| **[lockstep](https://github.com/Unskilled0ne/lockstep)** | Timing-Safe Compare | Demonstrates a byte-at-a-time attack recovering a secret through an early-exit comparator's timing side channel, then proves a constant-time compare leaks no signal |
 
 ---
 
