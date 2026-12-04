@@ -137,6 +137,8 @@ A library of focused repositories that each take **one security control and prov
 | **[enclave](https://github.com/Unskilled0ne/enclave)** | Cookie Scope | Demonstrates a `Domain=example.com` cookie being sent to an attacker-controlled sibling subdomain, then proves a host-only cookie stays confined to the exact host |
 | **[muster](https://github.com/Unskilled0ne/muster)** | Unsafe Reflection | Demonstrates `getattr(handler, user_name)()` invoking an internal destructive method and reaching dunder attributes (CWE-470), then proves an action allowlist blocks it |
 | **[lockstep](https://github.com/Unskilled0ne/lockstep)** | Timing-Safe Compare | Demonstrates a byte-at-a-time attack recovering a secret through an early-exit comparator's timing side channel, then proves a constant-time compare leaks no signal |
+| **[reveal](https://github.com/Unskilled0ne/reveal)** | Trojan Source | Demonstrates bidi-override and zero-width characters passing a naive ASCII-control check (CVE-2021-42574), then proves a dangerous-set scan catches and pinpoints them |
+| **[mint](https://github.com/Unskilled0ne/mint)** | Token Randomness | Demonstrates a UUIDv1 token leaking the host MAC and creation time and being time-ordered, then proves UUIDv4 tokens carry neither and are unpredictable |
 
 ---
 
