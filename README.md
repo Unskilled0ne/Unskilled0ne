@@ -106,6 +106,8 @@ A library of focused repositories that each take **one security control and prov
 | **[distil](https://github.com/Unskilled0ne/distil)** | LDAP Injection | Demonstrates a raw `(cn=…)` filter matching all entries for a `*` wildcard against an ldap3 mock directory, then proves RFC-4515 escaping neutralises it |
 | **[interlock](https://github.com/Unskilled0ne/interlock)** | Race Condition (TOCTOU) | Forces the interleaving so two concurrent withdrawals overdraw a non-atomic account (double-spend), then proves a lock serializes them so only one succeeds |
 | **[quill](https://github.com/Unskilled0ne/quill)** | CSV Formula Injection | Demonstrates a user cell staying a live `=HYPERLINK` formula in a naive CSV export, then proves neutralizing cells that start with formula triggers keeps them inert |
+| **[imprint](https://github.com/Unskilled0ne/imprint)** | Subresource Integrity | Demonstrates a tampered third-party script loading with no integrity check, then proves verifying it against a pinned SRI hash rejects the tamper |
+| **[rekey](https://github.com/Unskilled0ne/rekey)** | Session Fixation | Demonstrates an attacker-known session id becoming authenticated after an in-place login, then proves rotating the id on login makes the fixated id useless |
 
 ---
 
