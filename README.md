@@ -42,6 +42,32 @@ I am a cybersecurity engineer and Computer Science student at the University of 
 
 ---
 
+## 🧪 Security Control Proofs
+
+A library of focused repositories that each take **one security control and prove it works both ways in CI** — the control must *reject* an insecure/malicious sample and *pass* a hardened/benign one, asserted against a real engine (not a mock) on every push. Same discipline as the flagship projects, one control at a time.
+
+| Project | Domain | What CI proves (both directions) |
+| :--- | :--- | :--- |
+| **[revenant](https://github.com/Unskilled0ne/revenant)** | Active Directory | Audits a live Samba AD DC for weak objects (Kerberoastable SPN, AS-REP, over-privileged admins, LDAP signing off) → hardens → re-audits to zero |
+| **[sigil](https://github.com/Unskilled0ne/sigil)** | Supply-chain AppSec | SAST + secret + dependency + SBOM gates trip on a vulnerable sample and pass its clean twin; keyless Sigstore signing |
+| **[strata](https://github.com/Unskilled0ne/strata)** | SBOM diff + VEX | Syft/Grype show a real CVE present before a dependency bump and gone after; an OpenVEX statement suppresses an advisory with its justification |
+| **[harbinger](https://github.com/Unskilled0ne/harbinger)** | Threat Intel | Parses a STIX 2.1 feed (official `stix2`) and flags every known-bad event while staying silent on benign traffic |
+| **[bulwark](https://github.com/Unskilled0ne/bulwark)** | IaC Policy-as-Code | conftest (OPA/Rego) + checkov reject insecure Terraform and pass the secure baseline |
+| **[phalanx](https://github.com/Unskilled0ne/phalanx)** | Kubernetes Manifests | conftest + kube-score reject an insecure Deployment and pass a hardened one (shift-left pod security) |
+| **[carapace](https://github.com/Unskilled0ne/carapace)** | Container Hardening | hadolint + Trivy + dockle reject a sloppy image and accept a pinned, non-root, distroless build |
+| **[effigy](https://github.com/Unskilled0ne/effigy)** | Adversary Emulation | Detonates 6 ATT&CK techniques under a syscall sensor; each trips exactly its detection, benign baseline trips none |
+| **[snare](https://github.com/Unskilled0ne/snare)** | Network IDS | Crafted attack PCAPs each raise their Suricata rule; benign traffic stays silent |
+| **[portcullis](https://github.com/Unskilled0ne/portcullis)** | WAF | OWASP CRS / ModSecurity blocks SQLi/XSS/traversal/Log4Shell (403) and passes benign requests (200) |
+| **[sluice](https://github.com/Unskilled0ne/sluice)** | DNS Egress | Default-deny CoreDNS resolves an allowlist, sinkholes known-bad domains, and refuses everything else |
+| **[tessera](https://github.com/Unskilled0ne/tessera)** | Mutual TLS | Only a trusted-CA client certificate is admitted; no-cert and rogue-CA clients are refused |
+| **[keyward](https://github.com/Unskilled0ne/keyward)** | Secrets (Vault) | A least-privilege token reads only its own secret and encrypts via the transit engine without ever exporting the key |
+| **[warden](https://github.com/Unskilled0ne/warden)** | OIDC / JWT | Admits a valid JWT and rejects every forgery: expired, wrong aud/iss, rogue key, `alg:none`, tampered payload |
+| **[augur](https://github.com/Unskilled0ne/augur)** | API Security | Schemathesis flags an API that breaks its OpenAPI contract and passes its conformant twin |
+| **[splinter](https://github.com/Unskilled0ne/splinter)** | Fuzzing / Memory Safety | libFuzzer + AddressSanitizer find a planted stack-buffer-overflow and stay clean on the bounds-checked fix |
+| **[vellum](https://github.com/Unskilled0ne/vellum)** | Log Integrity | A hash-chained audit log verifies when pristine and detects + locates every edit, deletion, reorder and splice |
+
+---
+
 ## 🛠️ Technical Arsenal
 
 ```
