@@ -145,6 +145,8 @@ A library of focused repositories that each take **one security control and prov
 | **[holdfast](https://github.com/Unskilled0ne/holdfast)** | Tar Extraction | Demonstrates a tar member named `../escape.txt` escaping the destination under bare `extractall` (tar-slip), then proves `extractall(filter="data")` refuses it |
 | **[touchstone](https://github.com/Unskilled0ne/touchstone)** | Artifact Pinning | Demonstrates a tampered downloaded artifact being used without a hash check (supply-chain attack), then proves verifying it against a pinned SHA-256 rejects it |
 | **[brace](https://github.com/Unskilled0ne/brace)** | Format-String Injection | Demonstrates a user-controlled `str.format` string reading object attributes and a module `SECRET_KEY`, then proves treating input as a value blocks it |
+| **[knead](https://github.com/Unskilled0ne/knead)** | Key Derivation | Demonstrates a padded-password encryption key shared across users and containing the password, then proves a salted PBKDF2 KDF gives per-user, password-free keys |
+| **[sortie](https://github.com/Unskilled0ne/sortie)** | ORDER BY Injection | Demonstrates a blind-SQLi ordering oracle leaking a secret via row order (ORDER BY can't be parameterized), then proves a column+direction allowlist blocks it |
 
 ---
 
