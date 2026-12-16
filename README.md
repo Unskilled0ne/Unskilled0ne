@@ -23,7 +23,7 @@ I am a cybersecurity engineer and Computer Science student at the University of 
 
 ## 🚀 Security Projects
 
-My tools live in four repositories, grouped by discipline. Every tool is proven in CI against a real engine, kernel, directory or cluster, not a mock.
+My tools live in three repositories grouped by discipline, followed by the control-proof labs and the homelab they run on. Every tool is proven in CI against a real engine, kernel, directory or cluster, not a mock.
 
 ### [defense-stack](https://github.com/Unskilled0ne/defense-stack): detection, deception and response
 
